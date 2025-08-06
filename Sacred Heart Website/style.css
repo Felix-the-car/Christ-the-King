@@ -1,0 +1,12 @@
+header {
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    float: right;
+    margin-right: 20px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
